@@ -1,0 +1,8 @@
+Welcome to the wiki for ESIP's Community Ontology Repository!
+
+This wiki includes information about the repository's background and motivation, its deployment and management process, and in time, how to use the deployed repository.
+
+The MMI project is excited to be deploying their ontology repository service to the cloud on behalf of the ESIP Federation, and looks forward to extensive community participation and feedback in any and all phases of the project.  Let's get started!
+
+
+
