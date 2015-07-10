@@ -1,6 +1,7 @@
 ## More Documentation
 
 * The [ESIP Testbed Page for COR](http://testbed.esipfed.org/cor_prototype)
+* The [Original COR Proposal](Original-COR-Proposal)
 * About the [MMI Ontology Registry and Repository](https://marinemetadata.org/mmiorrusrman)
 * About [MMI's Semantic Framework](http://marinemetadata.org/semanticframework)
  * Architectural, requirements, and use case documentation
