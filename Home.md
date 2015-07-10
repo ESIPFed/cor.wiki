@@ -6,7 +6,7 @@ The MMI project is excited to be deploying their ontology repository service to 
 
 **[Background and Motivation](Background-and-Motivation)** — Why are we doing this?
 
-**[Deployment Process](Deployment-Process)** — What's going on technically?
+**[Deployment Approach](Deployment-Approach)** — What's going on technically?
 
 **[Management Process](Management-Process)** — How will this work be managed? 
 
