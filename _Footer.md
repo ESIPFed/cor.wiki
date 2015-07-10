@@ -1,1 +1,1 @@
-For more information about COR, visit [Documentation and Contacts](Documentation-and-Contacts), or contact John Graybeal at jbgraybeal - at - mindspring.com
+[COR Home Page](Home)                                          [More information about COR](Documentation-and-Contacts)
