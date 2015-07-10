@@ -4,5 +4,10 @@ This wiki includes information about the repository's background and motivation,
 
 The MMI project is excited to be deploying their ontology repository service to the cloud on behalf of the ESIP Federation, and looks forward to extensive community participation and feedback in any and all phases of the project.  Let's get started!
 
+** [Background and Motivation] **
+
+**[Deployment Process]** — What's going on?
+
+** [Management Process] — How will this work? **
 
 
