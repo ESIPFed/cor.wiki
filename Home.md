@@ -12,6 +12,8 @@ The MMI project is excited to be deploying their ontology repository service to 
 
 **[Operational Overview](Operational-Overview)** — How will the COR work?
 
+**[Original COR Proposal](Original-COR-Proposal)** 
+
 **[Documentation and Contacts](Documentation-and-Contacts)** — Find out more!
 
 
