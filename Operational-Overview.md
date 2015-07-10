@@ -1,0 +1,3 @@
+The working Community Ontology Repository, or COR, will not be available to the public for a few months. As we get closer to releasing it, we'll provide more information on this page about what it's like to use the software.
+
+In the meantime, you are welcome to visit the existing MMI Ontology Registry and Repository at http://mmisw.org/orr, and read about its capabilities in [the documentation at MMI](http://marinemetadata.org/).
