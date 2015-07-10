@@ -10,6 +10,8 @@ The MMI project is excited to be deploying their ontology repository service to 
 
 **[Management Process](Management-Process)** — How will this work be managed? 
 
+**[Operational Overview](Operational-Overview)** — How will the COR work?
 
+**[Documentation and Contacts](Documentation-and-Contacts)** — Find out more!
 
 
