@@ -8,8 +8,8 @@ When modifications are made to the ESIPFed/mmiorr repository, the ORR team will 
 
 The ORR instance to be used for the ESIP Community Ontology Repository will be deployed on an AWS instance (that is, on the cloud).
 
-URLs based in the ESIP domain will be used as the primary location of the services of the COR. These will be forwarded to the actual instance hosted on the AWS.
+URLs based in the ESIP domain will be used as the primary location of the services of the COR. These URLs will be handled by the actual instance hosted on the AWS.
 
-The URIs generated for the terms in the ontology repository (in ORR, these begin http://mmisw.org/orr/) will use the same path as the location of the ontologies URL in the ESIP domain. This will allow resolution of the terms using their actual URIs, a key feature of the ORR repository service.
+Automatic resolution of ontologies and terms is an important feature of the MMI ORR, and will be available with COR as well. To achieve this, the URIs generated for the terms in the COR ontology repository (in ORR, these begin http://mmisw.org/orr/; the ESIP path is not finalized) use the same path as the COR ontologies stored in the ESIP domain. 
 
 Additional services, currently associated with MMI's ORR (such as ontology services available under the http://mmisw.org/ont/ path, and any other services that may be provided) will be available at ESIPFed URLs to be determined.
