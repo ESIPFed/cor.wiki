@@ -1,4 +1,6 @@
-Welcome to COR! You're reached the wiki for ESIP's Community Ontology Repository.
+Welcome to COR! You're reached the wiki for ESIP's Community Ontology Repository.  <a href="http://esipfed.org">![](http://badge.esipfed.org/testbed.svg?display=logo)</a> 
+<a href="http://esipfed.org">![](http://badge.esipfed.org/semanticweb.svg?display=logo)</a>
+
 
 This wiki includes information about the repository's background and motivation, its deployment and management process, and in time, how to use the deployed repository.
 
