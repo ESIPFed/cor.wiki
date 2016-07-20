@@ -4,6 +4,8 @@ Welcome to COR! You're reached the wiki for ESIP's Community Ontology Repository
 
 This wiki includes information about the repository's background and motivation, its deployment and management process, and in time, how to use the deployed repository.
 
+If you are looking for information about COR itself, please visit [the COR service on ESIP](http://cor.esipfed.org/ont) or [the COR homepage](http://esipfed.github.io/cor). Thanks!
+
 The MMI project is excited to be deploying their ontology repository service to the cloud on behalf of the ESIP Federation, and looks forward to extensive community participation and feedback in any and all phases of the project.  Let's get started!
 
 **[Background and Motivation](Background-and-Motivation)** — Why are we doing this?
