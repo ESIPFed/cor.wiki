@@ -15,7 +15,18 @@
   * Give it a name and save
 
 # Adding User Credentials
- * Open a terminal 
+ * Open a terminal as root user
+     * `ssh -i _keypair.pem_ ec2-user@ec2-34-216-150-176.us-west-2.compute.amazonaws.com`
+     * `sudo adduser _username_`
+     * `sudo passwd _username_`
+     * `provide a password`
+ * Update sudo file to provide new user sudo privleges 
+   * **NOTE: USE CATION WITH WHO THESE ARE PROVIDED**. 
+   * Add the folloing text below "## Allow root to run any commands anywhere"
+   * `sudo visudo`
+       * `root    ALL=(ALL)       ALL`
+       * `_username_ ALL=(ALL) ALL`
+
 
 
 
