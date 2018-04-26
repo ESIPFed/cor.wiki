@@ -21,12 +21,14 @@
      * `sudo passwd _username_`
      * `provide a password`
  * Update sudo file to provide new user sudo privleges 
-   * **NOTE: USE CATION WITH WHO THESE ARE PROVIDED**. 
+   * **NOTE: USE CAUTION WITH WHO THESE ARE PROVIDED**. 
    * Add the folloing text below "## Allow root to run any commands anywhere"
    * `sudo visudo`
        * `root    ALL=(ALL)       ALL`
        * `_username_ ALL=(ALL) ALL`
 
 
+# COR Setup
 
+See https://github.com/ESIPFed/cor/blob/master/setup/setup-april-2018.md
 
