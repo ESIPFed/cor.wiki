@@ -12,4 +12,4 @@ At http://github.org/esipfed/mmiorr, this fork will follow the MMI repository, b
 
 ## ESIP Federation COR repository
 
-At http://github.org/esipfed/cor, this repository manages the project associated with creating and deploying the Community Ontology Repository. It hosts [this wiki](https://github.com/ESIPFed/cor/wiki), the ESIP COR project's [issues tracker](http://github.com/ESIPFed/cor/issues View or contribute issues here!), and any standalone ESIP-specific utilities or software needed for this project.
+At http://github.org/esipfed/cor, this repository manages the project associated with creating and deploying the Community Ontology Repository. It hosts [this wiki](https://github.com/ESIPFed/cor/wiki), the ESIP COR project's [issues tracker](http://github.com/ESIPFed/cor/issues) View or contribute issues here!, and any standalone ESIP-specific utilities or software needed for this project.
