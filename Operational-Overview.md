@@ -1,3 +1,3 @@
-The working Community Ontology Repository, or COR, will not be available to the public for a few months. As we get closer to releasing it, we'll provide more information on this page about what it's like to use the software.
+The [Community Ontology Repository](https://cor.esipfed.org/orr), or COR, is deployed on an Amazon Web Services system for use by the general public. This deployment is supported by members of the ESIP community and staff, and particularly by the [Semantic Technologies Committee](http://wiki.esipfed.org/index.php/Semantic_Technologies), who oversee the operational activities required to support the COR.
 
-In the meantime, you are welcome to visit the existing MMI Ontology Registry and Repository at http://mmisw.org/orr, and read about its capabilities in [the online documentation at MMI](https://marinemetadata.org/mmiorrusrman).
+Any user can use the COR and contribute vocabularies and ontologies to it. If you are a heavy user, please consider joining the [ESIP Federation](https://esipfed.org) and becoming a member of the Semantic Committee, so that you can provide input to the project and perhaps contribute your own expertise.
