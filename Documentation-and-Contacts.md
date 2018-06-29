@@ -1,3 +1,5 @@
+_**This page is out of date and should not be used.**_
+
 ## More Documentation
 
 * The [ESIP Testbed Page for COR](http://testbed.esipfed.org/cor_prototype)
