@@ -10,12 +10,14 @@ The MMI project is excited to have deployed their ontology repository service to
 
 **[Background and Motivation](Background-and-Motivation)** — Why are we doing this?
 
-**[Deployment Approach](Deployment-Approach)** — What's going on technically?
-
 **[Management Process](Management-Process)** — How will this work be managed? 
 
 **[Operational Overview](Operational-Overview)** — How will the COR work?
 
 **[Documentation and Contacts](Documentation-and-Contacts)** — Find out more!
+
+**[Repository Organization](Repository-Organization)** — The different components contributing to ORR
+
+**[Deployment Approach](Deployment-Approach)** — What's going on technically?
 
 **[Original COR Proposal](Original-COR-Proposal)** 
