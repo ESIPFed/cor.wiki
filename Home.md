@@ -3,7 +3,9 @@ Welcome to COR! You're reached the wiki for ESIP's Community Ontology Repository
 
 This wiki includes information about the repository's background and motivation, and its deployment and management process. 
 
-> [!NOTE] Some of the wiki's pages are considerably outdated. These will be marked with ⚠️ _**Page Outdated—Update Planned**_ tags at the top.
+> [!WARNING] 
+> Some of the wiki's pages are considerably outdated. These will be marked at the top with <br/>
+> ⚠️ _**Page Outdated—Update Planned**_
 
 Information about COR itself, including how to use it, can be found by visiting [the actual COR service on ESIP](http://cor.esipfed.org/ont) or [the COR homepage](http://esipfed.github.io/cor). Thanks!
 
