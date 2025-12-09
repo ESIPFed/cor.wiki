@@ -1,3 +1,6 @@
+> [!WARNING]
+> ⚠️ _**Documentation Outdated, Update Planned**_
+
 ## In the repositories
 
 An ESIP [mmiorr repository](http://github.com/esipfed/mmiorr) has been created and maintained as a fork of the MMI ORR software. This ESIP mmiorr repository will be used as the basis of ESIP's Community Ontology Repository service. Thus ESIP will always have control over this software, although for the most part it is expected to mirror MMI's software.
